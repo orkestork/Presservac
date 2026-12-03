@@ -305,7 +305,7 @@ export default async function MisPuntosPage() {
 
             {/* Foca motivacional */}
             <div className="flex flex-col items-center gap-3 rounded-2xl bg-gradient-to-br from-[#0C4A4A] to-[#D60517] p-6 text-center text-white">
-              <Image src="/presservac/logo.png" alt="Presservac" width={120} height={38} className="object-contain" />
+              <Image src="/presservac/logo.png" alt="Presservac" width={120} height={54} className="object-contain" />
               <div>
                 <p className="font-bold">¡Sigue comprando!</p>
                 <p className="mt-1 text-xs text-white/75">

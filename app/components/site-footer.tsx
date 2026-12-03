@@ -31,8 +31,8 @@ export default function SiteFooter() {
               <Image
                 src="/logo-white.png"
                 alt="Presservac"
-                width={260}
-                height={72}
+                width={1800}
+                height={815}
                 className="h-auto w-[210px] sm:w-[260px] md:w-[280px]"
               />
             </Link>
@@ -85,8 +85,8 @@ export default function SiteFooter() {
             <Image
               src="/logo-ficha.png"
               alt="FICHA"
-              width={5636}
-              height={3090}
+              width={1800}
+              height={815}
               className="h-auto w-[130px] shrink-0"
             />
           </div>

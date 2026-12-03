@@ -243,9 +243,9 @@ export default function SiteHeader({ currentUser }: SiteHeaderProps) {
               <Image
                 src="/logo.png"
                 alt="Presservac"
-                width={110}
-                height={30}
-                style={{ width: "100px", height: "auto" }}
+                width={1800}
+                height={815}
+                style={{ width: "120px", height: "auto" }}
                 priority
               />
             </Link>

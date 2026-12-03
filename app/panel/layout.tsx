@@ -176,7 +176,7 @@ export default function PanelLayout({ children }: { children: React.ReactNode })
           {!current ? (
             <Link href="/panel" className="flex shrink-0 items-center gap-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/presservac/logo.png" alt="Presservac" className="h-7 w-auto" />
+              <img src="/presservac/logo.png" alt="Presservac" className="h-9 w-auto" />
               <span className="hidden rounded-full bg-[#051C46]/[0.06] px-2.5 py-1 text-[11px] font-semibold text-[#051C46] sm:inline">Panel</span>
             </Link>
           ) : (

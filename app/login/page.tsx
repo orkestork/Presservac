@@ -539,7 +539,7 @@ export default function LoginPage() {
             Volver a Presservac
           </a>
           <a href={PUBLIC_SITE_URL} aria-label="Ir al sitio de Presservac" className="mb-8 block w-fit">
-            <Image src="/presservac/logo.png" alt="Presservac" width={180} height={57} priority />
+            <Image src="/presservac/logo.png" alt="Presservac" width={180} height={82} priority />
           </a>
 
           {/* Tipo de acceso */}
