@@ -153,28 +153,28 @@ export default function RegistroPage() {
       )}
 
       {/* Left side — form */}
-      <div className="flex flex-1 flex-col items-center justify-center px-6 py-8 lg:w-1/2 lg:h-full lg:overflow-y-auto">
-        <section className="w-full max-w-lg">
+      <div className="flex flex-1 flex-col items-center px-6 py-5 lg:w-1/2 lg:h-full lg:overflow-y-auto">
+        <section className="my-auto w-full max-w-lg">
         <a
           href={PUBLIC_SITE_URL}
-          className="mb-4 inline-flex items-center gap-2 text-sm font-semibold text-[#5f6368] transition-colors hover:text-[#D60517]"
+          className="mb-2 inline-flex items-center gap-2 text-sm font-semibold text-[#5f6368] transition-colors hover:text-[#D60517]"
         >
           <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" /></svg>
           Volver a Presservac
         </a>
-        <a href={PUBLIC_SITE_URL} aria-label="Ir al sitio de Presservac" className="mb-5 block w-fit">
-          <Image src="/presservac/logo.png" alt="Presservac" width={150} height={68} priority />
+        <a href={PUBLIC_SITE_URL} aria-label="Ir al sitio de Presservac" className="mb-3 block w-fit">
+          <Image src="/presservac/logo.png" alt="Presservac" width={120} height={54} priority />
         </a>
 
-        <h1 className="text-3xl font-extrabold tracking-tight text-[#051C46]">
+        <h1 className="text-[26px] leading-tight font-extrabold tracking-tight text-[#051C46]">
           Crear tu <span className="text-[#D60517]">cuenta</span>
         </h1>
-        <p className="mt-1 text-sm text-[#6e7379]">
+        <p className="mt-0.5 text-sm text-[#6e7379]">
           Crea tu cuenta y empieza a disfrutar una experiencia más ágil y organizada.
         </p>
 
         {/* Tab toggle */}
-        <div className="mt-4 flex border-b border-black/10">
+        <div className="mt-3 flex border-b border-black/10">
           <Link
             href="/login"
             className="flex items-center gap-2 pb-2.5 pr-6 text-sm font-bold text-[#6e7379] transition-colors hover:text-[#D60517]"
@@ -196,13 +196,13 @@ export default function RegistroPage() {
           </span>
         </div>
 
-        <form onSubmit={handleSubmit} className="mt-5 grid gap-x-4 gap-y-3 md:grid-cols-2">
+        <form onSubmit={handleSubmit} className="mt-3 grid gap-x-4 gap-y-2 md:grid-cols-2">
           <p className="border-b border-black/10 pb-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#051C46] md:col-span-2">Tus datos</p>
 
           <div>
             <label
               htmlFor="fullName"
-              className="mb-1 block text-[13px] font-medium text-[#333]"
+              className="mb-0.5 block text-[13px] font-medium text-[#333]"
             >
               Nombre completo
             </label>
@@ -213,14 +213,14 @@ export default function RegistroPage() {
               onChange={handleChange}
               placeholder="Tu nombre"
               required
-              className="w-full h-10 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
+              className="w-full h-9 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
             />
           </div>
 
           <div>
             <label
               htmlFor="company"
-              className="mb-1 block text-[13px] font-medium text-[#333]"
+              className="mb-0.5 block text-[13px] font-medium text-[#333]"
             >
               Empresa o taller
             </label>
@@ -230,14 +230,14 @@ export default function RegistroPage() {
               value={form.company}
               onChange={handleChange}
               placeholder="Nombre de tu negocio"
-              className="w-full h-10 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
+              className="w-full h-9 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
             />
           </div>
 
           <div>
             <label
               htmlFor="email"
-              className="mb-1 block text-[13px] font-medium text-[#333]"
+              className="mb-0.5 block text-[13px] font-medium text-[#333]"
             >
               Correo electrónico
             </label>
@@ -248,14 +248,14 @@ export default function RegistroPage() {
               onChange={handleChange}
               placeholder="tu@correo.com"
               required
-              className="w-full h-10 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
+              className="w-full h-9 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
             />
           </div>
 
           <div>
             <label
               htmlFor="phone"
-              className="mb-1 block text-[13px] font-medium text-[#333]"
+              className="mb-0.5 block text-[13px] font-medium text-[#333]"
             >
               Teléfono
             </label>
@@ -265,16 +265,16 @@ export default function RegistroPage() {
               value={form.phone}
               onChange={handleChange}
               placeholder="Tu número"
-              className="w-full h-10 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
+              className="w-full h-9 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
             />
           </div>
 
-          <p className="mt-2 border-b border-black/10 pb-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#051C46] md:col-span-2">Ubicación de entrega</p>
+          <p className="mt-1.5 border-b border-black/10 pb-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#051C46] md:col-span-2">Ubicación de entrega</p>
 
           <div>
             <label
               htmlFor="department"
-              className="mb-1 block text-[13px] font-medium text-[#333]"
+              className="mb-0.5 block text-[13px] font-medium text-[#333]"
             >
               Departamento
             </label>
@@ -283,7 +283,7 @@ export default function RegistroPage() {
               value={form.department}
               onChange={handleChange}
               required
-              className="w-full h-10 rounded-xl border border-black/10 bg-white px-3.5 text-sm outline-none transition focus:border-[#D60517]"
+              className="w-full h-9 rounded-xl border border-black/10 bg-white px-3.5 text-sm outline-none transition focus:border-[#D60517]"
             >
               <option value="">Selecciona un departamento</option>
               {departamentosColombia.map((department) => (
@@ -297,7 +297,7 @@ export default function RegistroPage() {
           <div>
             <label
               htmlFor="city"
-              className="mb-1 block text-[13px] font-medium text-[#333]"
+              className="mb-0.5 block text-[13px] font-medium text-[#333]"
             >
               Ciudad
             </label>
@@ -314,7 +314,7 @@ export default function RegistroPage() {
               }
               required
               disabled={!form.department}
-              className="w-full h-10 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
+              className="w-full h-9 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
             />
             <datalist id="registro-cities">
               {cityOptions.map((city) => (
@@ -326,7 +326,7 @@ export default function RegistroPage() {
           <div>
             <label
               htmlFor="addressLine1"
-              className="mb-1 block text-[13px] font-medium text-[#333]"
+              className="mb-0.5 block text-[13px] font-medium text-[#333]"
             >
               Dirección principal
             </label>
@@ -337,14 +337,14 @@ export default function RegistroPage() {
               onChange={handleChange}
               placeholder="Calle, carrera, barrio o punto de entrega"
               required
-              className="w-full h-10 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
+              className="w-full h-9 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
             />
           </div>
 
           <div>
             <label
               htmlFor="addressLine2"
-              className="mb-1 block text-[13px] font-medium text-[#333]"
+              className="mb-0.5 block text-[13px] font-medium text-[#333]"
             >
               Complemento de dirección
             </label>
@@ -354,16 +354,16 @@ export default function RegistroPage() {
               value={form.addressLine2}
               onChange={handleChange}
               placeholder="Apto, interior, piso, bodega..."
-              className="w-full h-10 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
+              className="w-full h-9 rounded-xl border border-black/10 px-3.5 text-sm outline-none transition disabled:bg-[#F7F7F7] focus:border-[#D60517]"
             />
           </div>
 
-          <p className="mt-2 border-b border-black/10 pb-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#051C46] md:col-span-2">Contraseña</p>
+          <p className="mt-1.5 border-b border-black/10 pb-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#051C46] md:col-span-2">Contraseña</p>
 
           <div>
             <label
               htmlFor="password"
-              className="mb-1 block text-[13px] font-medium text-[#333]"
+              className="mb-0.5 block text-[13px] font-medium text-[#333]"
             >
               Contraseña
             </label>
@@ -375,7 +375,7 @@ export default function RegistroPage() {
                 onChange={handleChange}
                 placeholder="Mínimo 8 caracteres"
                 required
-                className="w-full h-10 rounded-xl border border-black/10 px-3.5 pr-10 text-sm outline-none transition focus:border-[#D60517]"
+                className="w-full h-9 rounded-xl border border-black/10 px-3.5 pr-10 text-sm outline-none transition focus:border-[#D60517]"
               />
               <button type="button" onClick={() => setShowPassword((v) => !v)} className="absolute right-1.5 top-1/2 -translate-y-1/2 p-1.5 text-[#5f6368] hover:text-[#555]" aria-label={showPassword ? "Ocultar" : "Mostrar"}>
                 {showPassword ? (
@@ -390,7 +390,7 @@ export default function RegistroPage() {
           <div>
             <label
               htmlFor="confirmPassword"
-              className="mb-1 block text-[13px] font-medium text-[#333]"
+              className="mb-0.5 block text-[13px] font-medium text-[#333]"
             >
               Confirmar contraseña
             </label>
@@ -402,7 +402,7 @@ export default function RegistroPage() {
                 onChange={handleChange}
                 placeholder="Repite tu contraseña"
                 required
-                className="w-full h-10 rounded-xl border border-black/10 px-3.5 pr-10 text-sm outline-none transition focus:border-[#D60517]"
+                className="w-full h-9 rounded-xl border border-black/10 px-3.5 pr-10 text-sm outline-none transition focus:border-[#D60517]"
               />
               <button type="button" onClick={() => setShowConfirmPassword((v) => !v)} className="absolute right-1.5 top-1/2 -translate-y-1/2 p-1.5 text-[#5f6368] hover:text-[#555]" aria-label={showConfirmPassword ? "Ocultar" : "Mostrar"}>
                 {showConfirmPassword ? (
@@ -420,7 +420,7 @@ export default function RegistroPage() {
             </p>
           )}
 
-          <label className="mt-1 flex items-start gap-3 text-xs leading-5 text-[#4b5158] md:col-span-2">
+          <label className="flex items-start gap-3 text-xs leading-[18px] text-[#4b5158] md:col-span-2">
             <input
               type="checkbox"
               checked={acceptTerms}
@@ -445,14 +445,14 @@ export default function RegistroPage() {
             <button
               type="submit"
               disabled={isSubmitting || !acceptTerms}
-              className="h-11 w-full rounded-full bg-[#051C46] text-sm font-bold text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
+              className="h-10 w-full rounded-full bg-[#051C46] text-sm font-bold text-white transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
             >
               {isSubmitting ? "Creando cuenta..." : "Crear cuenta"}
             </button>
           </div>
         </form>
 
-        <p className="mt-4 text-center text-sm text-[#6e7379]">
+        <p className="mt-3 text-center text-sm text-[#6e7379]">
           ¿Ya tienes cuenta?{" "}
           <Link href="/login" className="font-bold text-[#0B2E6B] hover:underline">
             Iniciar sesión
