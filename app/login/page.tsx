@@ -22,6 +22,8 @@ const GUEST_CART_SYNC_KEY = "presservac-cart-synced-user";
 type AccessMode = "cliente" | "admin";
 
 const PUBLIC_SITE_URL = process.env.NEXT_PUBLIC_PUBLIC_SITE_URL || "https://presservac.com.co";
+// Acceso directo sin contraseña (temporal, solo si NEXT_PUBLIC_ACCESO_DIRECTO="1").
+const ACCESO_DIRECTO = process.env.NEXT_PUBLIC_ACCESO_DIRECTO === "1";
 
 const ACCESS_COPY: Record<AccessMode, { title: string; highlight: string; subtitle: string; button: string; image: string; imageAlt: string; caption: string }> = {
   cliente: {
@@ -603,6 +605,17 @@ export default function LoginPage() {
           </div>
           )}
 
+          {ACCESO_DIRECTO ? (
+            <div className="mt-6 space-y-3">
+              <a
+                href={`/api/auth/acceso-directo?tipo=${mode}`}
+                className="flex h-11 w-full items-center justify-center rounded-full bg-[#051C46] text-sm font-bold text-white transition-opacity hover:opacity-90"
+              >
+                {mode === "admin" ? "Entrar al panel" : "Entrar como cliente"}
+              </a>
+              <p className="text-center text-xs text-[#6e7379]">Acceso temporal sin contraseña para pruebas.</p>
+            </div>
+          ) : (
           <form noValidate onSubmit={handleSubmit} className="mt-6 space-y-5">
             <div className={invalidFields.includes("email") ? "field-shake" : ""}>
               <label htmlFor="email" className="mb-1.5 block text-sm font-medium text-[#333]">
@@ -688,6 +701,7 @@ export default function LoginPage() {
               {isSubmitting ? "Ingresando..." : copy.button}
             </button>
           </form>
+          )}
 
           {mode === "cliente" ? (
           <p className="mt-5 text-center text-sm text-[#6e7379]">
